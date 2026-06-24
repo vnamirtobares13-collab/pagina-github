@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio Profesional</title>
+    <style>
+        :root {
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --primary: #2563eb;
+            --border: #e2e8f0;
+        }
+        body {
+            font-family: system-ui, -apple-system, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        header, section {
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+            margin-bottom: 20px;
+            border: 1px solid var(--border);
+        }
+        header { text-align: center; }
+        h1 { margin: 0 0 10px 0; font-size: 2.5rem; color: var(--primary); }
+        h2 { margin-top: 0; border-bottom: 2px solid var(--border); padding-bottom: 8px; }
+        .tag {
+            display: inline-block;
+            background: #dbeafe;
+            color: var(--primary);
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            margin: 4px;
+        }
+        .project {
+            padding: 15px;
+            border-left: 4px solid var(--primary);
+            background: #f1f5f9;
+            margin-bottom: 15px;
+            border-radius: 0 8px 8px 0;
+        }
+        .project h3 { margin: 0 0 5px 0; }
+        .links a {
+            display: inline-block;
+            margin: 10px;
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .links a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Nombre y Presentación -->
+        <header>
+            <h1>Namir Tobares</h1>
+            <p style="font-size: 1.2rem; color: var(--text-muted);">Estudiante de primer año de la carrera de Programación Full Stack de la universidad de Capilla del Monte Bernardo Houssay</p>
+            <p>Mis metas es terminar es terminar la universidad para recibirme y mi motivacion es poner a prueba mis habilidades en la programación, sienda esta última lo que me apasiona</p>
+        </header>
+
+        <!-- Tecnologías e Intereses -->
+        <section>
+            <h2>Tecnologías y Áreas de Interés</h2>
+            <div>
+                <span class="tag">Git & GitHub</span>
+                <span class="tag">Desarrollo Web</span>
+                <span class="tag">PSeInt</span>
+                <span class="tag">VSCode</span>
+                <span class="tag">Word</span>
+                <span class="tag">PostgreSQL</span>
+            </div>
+        </section>
+        <section>
+            <h2>Proyectos y Experiencia</h2>
+            <div class="project">
+                <h3>Pasantias no rentadas</h3> <p>Fue un proyecto que ayudo aplicar conocimientos teóricos en un entorno de trabajo real para quienes no tienen experiencia y para descubrir si esa profesión realmente te gusta en el día a día.</p>
+              <h4>Experiencia</h4> <p> He realizado practicas profesionalizantes por dos meses en el Área de Accion Social de la Municipalidad de Villa de Soto, para ponerme a prueba y aplicar mis habilidades allí. </p>
+            </div>
+        </section>
+
+        <section style="text-align: center;">
+            <h2>Contacto y Redes</h2>
+            <p>¡Hablemos! Puedes encontrarme en mis canales profesionales:</p>
+            <div class="links">
+                <a href="[https://github.com/settings/profile]" target="_blank">GitHub</a>
+                <a href="[LLENAR]" target="_blank">LinkedIn</a>
+                <a href="[LLENAR]">Enviar Correo</a>
+            </div>
+        </section>
+    </div>
+
+</body>
+</html>
